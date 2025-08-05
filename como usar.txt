@@ -1,0 +1,5 @@
+python portscan.py 192.168.0.1 22,80,443
+
+python portscan.py 192.168.0.1 20-100 (com intervalo de portas)
+
+python portscan.py 192.168.0.1 1-1024 -b -v -o resultado.txt (salvando em arquivos)
